@@ -1,0 +1,36 @@
+check,passed,details
+reference_required_columns,TRUE,"Required: human_ensembl_gene_id, human_symbol_ensembl, mouse_ensembl_gene_id, mouse_symbol_ensembl, orthology_type"
+provenance_required_columns,TRUE,"Required: record_type, artifact, ensembl_release, status, sha256"
+release_116_provenance,TRUE,Source provenance identifies Release 116 and verified archive registry
+human_result_columns,TRUE,Script 05 human result tables have the required columns
+mouse_result_columns,TRUE,Script 05 combined-mouse result tables have the required columns
+reference_sha256_matches_provenance,TRUE,SHA-256: 607d41531bb4c9a6b8f4f2a7a69b7c7956d73dabf4bc1facd0cf7cfbbe75e03e
+reference_orthology_classes,TRUE,"Observed: ortholog_many2many, ortholog_one2many, ortholog_one2one, unmatched_no_human_ortholog, unmatched_no_mouse_ortholog"
+reference_human_id_format,TRUE,All nonmissing human IDs use the stable ENSG format
+reference_mouse_id_format,TRUE,All nonmissing mouse IDs use the stable ENSMUSG format
+reference_no_duplicate_records,TRUE,No duplicate species-pair/classification records
+paired_reference_has_both_ids,TRUE,Official orthology pairs have both IDs
+unmatched_reference_is_one_sided,TRUE,Each unmatched record has exactly one species ID
+human_tested_count,TRUE,Expected 21910 tested; observed 21910
+human_feature_ids_unique,TRUE,Tested feature IDs are nonmissing and unique
+human_bh_flags_match_adjusted_p,TRUE,BH flags match adjusted p-value < 0.05
+human_significant_count,TRUE,Expected 8497 significant; all-tested and DEG files contain 8497 and 8497
+human_deg_file_matches_all_tested,TRUE,BH-significant file matches exactly the all-tested table subset
+mouse_combined_day7_day21_tested_count,TRUE,Expected 12905 tested; observed 12905
+mouse_combined_day7_day21_feature_ids_unique,TRUE,Tested feature IDs are nonmissing and unique
+mouse_combined_day7_day21_bh_flags_match_adjusted_p,TRUE,BH flags match adjusted p-value < 0.05
+mouse_combined_day7_day21_significant_count,TRUE,Expected 2438 significant; all-tested and DEG files contain 2438 and 2438
+mouse_combined_day7_day21_deg_file_matches_all_tested,TRUE,BH-significant file matches exactly the all-tested table subset
+human_features_are_stable_ensembl_ids,TRUE,Human GEO feature IDs are stable Ensembl gene IDs
+mapping_audit_one_row_per_feature,TRUE,Each tested feature has exactly one audit row
+mapping_status_explicit,TRUE,All mapping outcomes have an explicit status
+mapped_gene_id_formats,TRUE,Unique mappings use species-appropriate stable IDs
+mapped_ids_unique_per_species,TRUE,No stable ID is assigned to multiple tested features within a species
+eligible_pairs_unique,TRUE,10007 eligible pairs; both stable IDs are unique
+eligible_pairs_match_reference,TRUE,Every eligible pair is classified ortholog_one2one in Release 116
+eligible_statistics_present,TRUE,Every eligible pair has finite effects and adjusted p-values in both species
+shared_classifications_reconcile,TRUE,802 shared = 504 concordant + 298 discordant + 0 sign-indeterminate
+shared_classification_matches_effect_signs,TRUE,Shared direction labels agree with observed effect signs
+shared_rows_significant_in_both,TRUE,All shared rows pass BH < 0.05 in both species
+all_expected_outputs_written,TRUE,Verified 8 nonempty outputs
+saved_table_row_counts,TRUE,Saved table row counts match in-memory results

@@ -1,0 +1,89 @@
+"dataset","GEO_accession","matrix_column","sample_title","condition","day","analysis_role","include_in_planned_comparison","exclusion_reason","tissue_or_source","disease_characteristic","age","sex"
+"GSE116250","GSM3219559","NF10","NF10","NF",,"Control","yes","","left ventricle","non-failing","54","Male"
+"GSE116250","GSM3219560","NF11","NF11","NF",,"Control","yes","","left ventricle","non-failing","41","Female"
+"GSE116250","GSM3219561","NF12","NF12","NF",,"Control","yes","","left ventricle","non-failing","56","Female"
+"GSE116250","GSM3219562","NF13","NF13","NF",,"Control","yes","","left ventricle","non-failing","58","Female"
+"GSE116250","GSM3219563","NF14","NF14","NF",,"Control","yes","","left ventricle","non-failing","60","Male"
+"GSE116250","GSM3219558","NF1","NF1","NF",,"Control","yes","","left ventricle","non-failing","43","Male"
+"GSE116250","GSM3219566","NF3","NF3","NF",,"Control","yes","","left ventricle","non-failing","60","Male"
+"GSE116250","GSM3219568","NF5","NF5","NF",,"Control","yes","","left ventricle","non-failing","40","Male"
+"GSE116250","GSM3219570","NF7","NF7","NF",,"Control","yes","","left ventricle","non-failing","31","Male"
+"GSE116250","GSM3219564","NF15","NF15","NF",,"Control","yes","","left ventricle","non-failing","52","Male"
+"GSE116250","GSM3219565","NF2","NF2","NF",,"Control","yes","","left ventricle","non-failing","46","Male"
+"GSE116250","GSM3219567","NF4","NF4","NF",,"Control","yes","","left ventricle","non-failing","46","Male"
+"GSE116250","GSM3219569","NF6","NF6","NF",,"Control","yes","","left ventricle","non-failing","54","Male"
+"GSE116250","GSM3219571","NF8","NF8","NF",,"Control","yes","","left ventricle","non-failing","46","Male"
+"GSE116250","GSM3219576","DCM8","DCM8","DCM",,"Experiment","yes","","left ventricle","dilated cardiomyopathy","57","Male"
+"GSE116250","GSM3219580","DCM14","DCM14","DCM",,"Experiment","yes","","left ventricle","dilated cardiomyopathy","47","Male"
+"GSE116250","GSM3219578","DCM12","DCM12","DCM",,"Experiment","yes","","left ventricle","dilated cardiomyopathy","51","Male"
+"GSE116250","GSM3219579","DCM13","DCM13","DCM",,"Experiment","yes","","left ventricle","dilated cardiomyopathy","27","Male"
+"GSE116250","GSM3219577","DCM11","DCM11","DCM",,"Experiment","yes","","left ventricle","dilated cardiomyopathy","59","Female"
+"GSE116250","GSM3219582","DCM17","DCM17","DCM",,"Experiment","yes","","left ventricle","dilated cardiomyopathy","49","Male"
+"GSE116250","GSM3219581","DCM16","DCM16","DCM",,"Experiment","yes","","left ventricle","dilated cardiomyopathy","51","Female"
+"GSE116250","GSM3219583","DCM18","DCM18","DCM",,"Experiment","yes","","left ventricle","dilated cardiomyopathy","29","Male"
+"GSE116250","GSM3219584","DCM19","DCM19","DCM",,"Experiment","yes","","left ventricle","dilated cardiomyopathy","57","Male"
+"GSE116250","GSM3219586","DCM21","DCM21","DCM",,"Experiment","yes","","left ventricle","dilated cardiomyopathy","52","Male"
+"GSE116250","GSM3219585","DCM20","DCM20","DCM",,"Experiment","yes","","left ventricle","dilated cardiomyopathy","45","Male"
+"GSE116250","GSM3219587","DCM22","DCM22","DCM",,"Experiment","yes","","left ventricle","dilated cardiomyopathy","65","Male"
+"GSE116250","GSM3219588","DCM24","DCM24","DCM",,"Experiment","yes","","left ventricle","dilated cardiomyopathy","63","Male"
+"GSE116250","GSM3219589","DCM26","DCM26","DCM",,"Experiment","yes","","left ventricle","dilated cardiomyopathy","39","Male"
+"GSE116250","GSM3219590","DCM28","DCM28","DCM",,"Experiment","yes","","left ventricle","dilated cardiomyopathy","43","Male"
+"GSE116250","GSM3219591","DCM29","DCM29","DCM",,"Experiment","yes","","left ventricle","dilated cardiomyopathy","41","Male"
+"GSE116250","GSM3219572","DCM2","DCM2","DCM",,"Experiment","yes","","left ventricle","dilated cardiomyopathy","38","Male"
+"GSE116250","GSM3219592","DCM31","DCM31","DCM",,"Experiment","yes","","left ventricle","dilated cardiomyopathy","20","Male"
+"GSE116250","GSM3219593","DCM32","DCM32","DCM",,"Experiment","yes","","left ventricle","dilated cardiomyopathy","21","Male"
+"GSE116250","GSM3219594","DCM33","DCM33","DCM",,"Experiment","yes","","left ventricle","dilated cardiomyopathy","64","Male"
+"GSE116250","GSM3219595","DCM34","DCM34","DCM",,"Experiment","yes","","left ventricle","dilated cardiomyopathy","59","Male"
+"GSE116250","GSM3219596","DCM35","DCM35","DCM",,"Experiment","yes","","left ventricle","dilated cardiomyopathy","57","Female"
+"GSE116250","GSM3219597","DCM38","DCM38","DCM",,"Experiment","yes","","left ventricle","dilated cardiomyopathy","52","Male"
+"GSE116250","GSM3219598","DCM39","DCM39","DCM",,"Experiment","yes","","left ventricle","dilated cardiomyopathy","65","Male"
+"GSE116250","GSM3219573","DCM3","DCM3","DCM",,"Experiment","yes","","left ventricle","dilated cardiomyopathy","66","Male"
+"GSE116250","GSM3219599","DCM43","DCM43","DCM",,"Experiment","yes","","left ventricle","dilated cardiomyopathy","28","Male"
+"GSE116250","GSM3219600","DCM44","DCM44","DCM",,"Experiment","yes","","left ventricle","dilated cardiomyopathy","66","Male"
+"GSE116250","GSM3219601","DCM46","DCM46","DCM",,"Experiment","yes","","left ventricle","dilated cardiomyopathy","46","Female"
+"GSE116250","GSM3219609","ICM47","ICM47","ICM",,"Excluded","no","ICM excluded per scope","left ventricle","ischemic cardiomyopathy","63","Male"
+"GSE116250","GSM3219610","ICM49","ICM49","ICM",,"Excluded","no","ICM excluded per scope","left ventricle","ischemic cardiomyopathy","56","Male"
+"GSE116250","GSM3219574","DCM4","DCM4","DCM",,"Experiment","yes","","left ventricle","dilated cardiomyopathy","26","Male"
+"GSE116250","GSM3219611","ICM50","ICM50","ICM",,"Excluded","no","ICM excluded per scope","left ventricle","ischemic cardiomyopathy","55","Male"
+"GSE116250","GSM3219612","ICM52","ICM52","ICM",,"Excluded","no","ICM excluded per scope","left ventricle","ischemic cardiomyopathy","49","Male"
+"GSE116250","GSM3219613","ICM53","ICM53","ICM",,"Excluded","no","ICM excluded per scope","left ventricle","ischemic cardiomyopathy","54","Male"
+"GSE116250","GSM3219614","ICM54","ICM54","ICM",,"Excluded","no","ICM excluded per scope","left ventricle","ischemic cardiomyopathy","56","Female"
+"GSE116250","GSM3219615","ICM55","ICM55","ICM",,"Excluded","no","ICM excluded per scope","left ventricle","ischemic cardiomyopathy","60","Female"
+"GSE116250","GSM3219616","ICM56","ICM56","ICM",,"Excluded","no","ICM excluded per scope","left ventricle","ischemic cardiomyopathy","56","Male"
+"GSE116250","GSM3219617","ICM58","ICM58","ICM",,"Excluded","no","ICM excluded per scope","left ventricle","ischemic cardiomyopathy","62","Male"
+"GSE116250","GSM3219618","ICM59","ICM59","ICM",,"Excluded","no","ICM excluded per scope","left ventricle","ischemic cardiomyopathy","49","Male"
+"GSE116250","GSM3219619","ICM61","ICM61","ICM",,"Excluded","no","ICM excluded per scope","left ventricle","ischemic cardiomyopathy","61","Male"
+"GSE116250","GSM3219620","ICM63","ICM63","ICM",,"Excluded","no","ICM excluded per scope","left ventricle","ischemic cardiomyopathy","55","Female"
+"GSE116250","GSM3219621","ICM64","ICM64","ICM",,"Excluded","no","ICM excluded per scope","left ventricle","ischemic cardiomyopathy","58","Male"
+"GSE116250","GSM3219575","DCM6","DCM6","DCM",,"Experiment","yes","","left ventricle","dilated cardiomyopathy","66","Female"
+"GSE116250","GSM3219602","DCM72","DCM72","DCM",,"Experiment","yes","","left ventricle","dilated cardiomyopathy","61","Male"
+"GSE116250","GSM3219603","DCM73","DCM73","DCM",,"Experiment","yes","","left ventricle","dilated cardiomyopathy","49","Male"
+"GSE116250","GSM3219604","DCM74","DCM74","DCM",,"Experiment","yes","","left ventricle","dilated cardiomyopathy","55","Male"
+"GSE116250","GSM3219605","DCM75","DCM75","DCM",,"Experiment","yes","","left ventricle","dilated cardiomyopathy","43","Female"
+"GSE116250","GSM3219606","DCM76","DCM76","DCM",,"Experiment","yes","","left ventricle","dilated cardiomyopathy","47","Male"
+"GSE116250","GSM3219607","DCM77","DCM77","DCM",,"Experiment","yes","","left ventricle","dilated cardiomyopathy","44","Male"
+"GSE116250","GSM3219608","DCM78","DCM78","DCM",,"Experiment","yes","","left ventricle","dilated cardiomyopathy","57","Female"
+"GSE101977","GSM2719993","RNA-seq_sham_d2_rep1","RNA-seq_sham_d2_rep1","Sham","2","Excluded","no","Non-Day-21 sample excluded per scope","Mouse left ventricle, sham day 2.",,,
+"GSE101977","GSM2719994","RNA-seq_sham_d2_rep2","RNA-seq_sham_d2_rep2","Sham","2","Excluded","no","Non-Day-21 sample excluded per scope","Mouse left ventricle, sham day 2.",,,
+"GSE101977","GSM2719995","RNA-seq_sham_d2_rep3","RNA-seq_sham_d2_rep3","Sham","2","Excluded","no","Non-Day-21 sample excluded per scope","Mouse left ventricle, sham day 2.",,,
+"GSE101977","GSM2719996","RNA-seq_TAC_d2_rep1","RNA-seq_TAC_d2_rep1","TAC","2","Excluded","no","Non-Day-21 sample excluded per scope","Mouse left ventricle, TAC day 2.",,,
+"GSE101977","GSM2719997","RNA-seq_TAC_d2_rep2","RNA-seq_TAC_d2_rep2","TAC","2","Excluded","no","Non-Day-21 sample excluded per scope","Mouse left ventricle, TAC day 2.",,,
+"GSE101977","GSM2719998","RNA-seq_TAC_d2_rep3","RNA-seq_TAC_d2_rep3","TAC","2","Excluded","no","Non-Day-21 sample excluded per scope","Mouse left ventricle, TAC day 2.",,,
+"GSE101977","GSM2719999","RNA-seq_sham_d4_rep1","RNA-seq_sham_d4_rep1","Sham","4","Excluded","no","Non-Day-21 sample excluded per scope","Mouse left ventricle, sham day 4.",,,
+"GSE101977","GSM2720000","RNA-seq_sham_d4_rep2","RNA-seq_sham_d4_rep2","Sham","4","Excluded","no","Non-Day-21 sample excluded per scope","Mouse left ventricle, sham day 4.",,,
+"GSE101977","GSM2720001","RNA-seq_sham_d4_rep3","RNA-seq_sham_d4_rep3","Sham","4","Excluded","no","Non-Day-21 sample excluded per scope","Mouse left ventricle, sham day 4.",,,
+"GSE101977","GSM2720002","RNA-seq_TAC_d4_rep1","RNA-seq_TAC_d4_rep1","TAC","4","Excluded","no","Non-Day-21 sample excluded per scope","Mouse left ventricle, TAC day 4.",,,
+"GSE101977","GSM2720003","RNA-seq_TAC_d4_rep2","RNA-seq_TAC_d4_rep2","TAC","4","Excluded","no","Non-Day-21 sample excluded per scope","Mouse left ventricle, TAC day 4.",,,
+"GSE101977","GSM2720004","RNA-seq_TAC_d4_rep3","RNA-seq_TAC_d4_rep3","TAC","4","Excluded","no","Non-Day-21 sample excluded per scope","Mouse left ventricle, TAC day 4.",,,
+"GSE101977","GSM2720005","RNA-seq_sham_d7_rep1","RNA-seq_sham_d7_rep1","Sham","7","Excluded","no","Non-Day-21 sample excluded per scope","Mouse left ventricle, sham day 7.",,,
+"GSE101977","GSM2720006","RNA-seq_sham_d7_rep2","RNA-seq_sham_d7_rep2","Sham","7","Excluded","no","Non-Day-21 sample excluded per scope","Mouse left ventricle, sham day 7.",,,
+"GSE101977","GSM2720007","RNA-seq_sham_d7_rep3","RNA-seq_sham_d7_rep3","Sham","7","Excluded","no","Non-Day-21 sample excluded per scope","Mouse left ventricle, sham day 7.",,,
+"GSE101977","GSM2720008","RNA-seq_TAC_d7_rep1","RNA-seq_TAC_d7_rep1","TAC","7","Excluded","no","Non-Day-21 sample excluded per scope","Mouse left ventricle, TAC day 7.",,,
+"GSE101977","GSM2720009","RNA-seq_TAC_d7_rep2","RNA-seq_TAC_d7_rep2","TAC","7","Excluded","no","Non-Day-21 sample excluded per scope","Mouse left ventricle, TAC day 7.",,,
+"GSE101977","GSM2720010","RNA-seq_TAC_d7_rep3","RNA-seq_TAC_d7_rep3","TAC","7","Excluded","no","Non-Day-21 sample excluded per scope","Mouse left ventricle, TAC day 7.",,,
+"GSE101977","GSM2720011","RNA-seq_sham_d21_rep1","RNA-seq_sham_d21_rep1","Sham","21","Control","yes","","Mouse left ventricle, sham day 21.",,,
+"GSE101977","GSM2720012","RNA-seq_sham_d21_rep2","RNA-seq_sham_d21_rep2","Sham","21","Control","yes","","Mouse left ventricle, sham day 21.",,,
+"GSE101977","GSM2720013","RNA-seq_sham_d21_rep3","RNA-seq_sham_d21_rep3","Sham","21","Control","yes","","Mouse left ventricle, sham day 21.",,,
+"GSE101977","GSM2720014","RNA-seq_TAC_d21_rep1","RNA-seq_TAC_d21_rep1","TAC","21","Experiment","yes","","Mouse left ventricle, TAC day 21.",,,
+"GSE101977","GSM2720015","RNA-seq_TAC_d21_rep2","RNA-seq_TAC_d21_rep2","TAC","21","Experiment","yes","","Mouse left ventricle, TAC day 21.",,,
+"GSE101977","GSM2720016","RNA-seq_TAC_d21_rep3","RNA-seq_TAC_d21_rep3","TAC","21","Experiment","yes","","Mouse left ventricle, TAC day 21.",,,

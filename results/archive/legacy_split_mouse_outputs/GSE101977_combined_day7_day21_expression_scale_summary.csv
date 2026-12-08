@@ -1,0 +1,2 @@
+"dataset","input_scale","input_rows","selected_samples","input_min","input_median","input_max","input_zero_fraction","retained_transformed_min","retained_transformed_median","retained_transformed_max","transformed_finite"
+"GSE101977","GEO-supplied, untransformed RPKM",23951,12,0,1.077205,15660.1,0.308310021850166,0,3.05685314148761,13.9348979273515,TRUE

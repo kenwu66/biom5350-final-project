@@ -1,0 +1,12 @@
+"metric","value"
+"initial_foreground_unique_genes",504
+"effective_foreground_genes_with_GO_BP",473
+"foreground_lost_no_OrgDb_key",0
+"foreground_lost_no_GO_BP_annotation",31
+"initial_background_unique_genes",10007
+"effective_background_genes_with_GO_BP",9360
+"background_lost_no_OrgDb_key",0
+"background_lost_no_GO_BP_annotation",647
+"GO_BP_terms_eligible_by_universe_and_size",13410
+"GO_BP_terms_returned_and_tested",5221
+"GO_BP_terms_significant_BH_lt_0.05",6

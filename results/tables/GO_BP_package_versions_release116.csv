@@ -1,0 +1,6 @@
+"package","version"
+"R","4.5.2"
+"AnnotationDbi","1.72.0"
+"org.Hs.eg.db","3.22.0"
+"clusterProfiler","4.18.4"
+"ggplot2","4.0.3"

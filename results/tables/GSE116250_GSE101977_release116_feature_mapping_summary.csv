@@ -1,0 +1,6 @@
+species,mapping_status,N
+Human,mapped_unique,20713
+Human,unmatched_not_in_reference,1197
+Mouse,ambiguous_symbol_multiple_gene_ids,36
+Mouse,mapped_unique,11850
+Mouse,unmatched_symbol,1019

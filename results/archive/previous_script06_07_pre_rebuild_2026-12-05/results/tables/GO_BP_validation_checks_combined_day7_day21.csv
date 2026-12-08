@@ -1,0 +1,11 @@
+"check","passed"
+"primary input contains 503 unique concordant human Ensembl IDs",TRUE
+"background contains 9,995 unique eligible tested pairs",TRUE
+"all primary IDs are included in the background universe",TRUE
+"input IDs use stable human Ensembl gene ID format",TRUE
+"GO BP annotation mappings are within the declared background",TRUE
+"mapped plus unmapped primary genes reconcile to 503",TRUE
+"mapped plus unmapped background genes reconcile to 9,995",TRUE
+"complete enrichment table saved without significance filtering",TRUE
+"all returned enrichment terms are GO BP and have BH-adjusted p-values",TRUE
+"dot plot file was generated",TRUE

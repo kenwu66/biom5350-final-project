@@ -1,0 +1,20 @@
+"check","passed"
+"foreground has 504 unique concordant pairs",TRUE
+"background has 10,007 unique eligible ortholog pairs",TRUE
+"input human Ensembl IDs use stable ENSG format",TRUE
+"human-mouse background pairs are unique",TRUE
+"foreground is a subset of the background",TRUE
+"OrgDb key mapping losses reconcile to input sets",TRUE
+"mapped plus unmapped foreground reconciles",TRUE
+"mapped plus unmapped background reconciles",TRUE
+"effective foreground/background identifiers are unique",TRUE
+"effective foreground is a subset of effective background",TRUE
+"all returned terms are GO BP terms",TRUE
+"returned term gene IDs belong to effective foreground",TRUE
+"term counts and GeneRatio/BgRatio denominators are consistent",TRUE
+"hypergeometric p-values match independent phyper calculation",TRUE
+"BH values match independent p.adjust calculation",TRUE
+"all returned BH-adjusted p-values are within [0,1]",TRUE
+"complete enrichment table was saved",TRUE
+"mapping audits, summaries, parameters, and input provenance were saved",TRUE
+"dot plot was generated",TRUE

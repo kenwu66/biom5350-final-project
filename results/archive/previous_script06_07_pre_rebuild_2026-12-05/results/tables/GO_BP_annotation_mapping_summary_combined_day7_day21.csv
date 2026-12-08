@@ -1,0 +1,3 @@
+"set","input_gene_count","genes_with_GO_BP_annotation","genes_without_GO_BP_annotation","identifiers_submitted_to_ORA"
+"primary_concordant_shared_DEGs",503,472,31,503
+"eligible_tested_one_to_one_background",9995,9352,643,9995

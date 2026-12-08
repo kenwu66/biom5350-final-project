@@ -1,57 +1,25 @@
-# Project
+# Project instructions
 
-Compare transcriptional changes between human dilated cardiomyopathy (DCM) and mouse transverse aortic constriction (TAC)-induced cardiac remodeling at Day 21. Identify shared differentially expressed genes (DEGs) and compare their signed effect estimates across species.
+Compare transcriptional changes in human dilated cardiomyopathy (DCM) and mouse transverse aortic constriction (TAC), identify shared differentially expressed genes (DEGs), and compare signed expression differences across species. The approved workflow and methods are recorded in `plan/analysis_plan.md`; the root `README.md` is the source of truth for exact script commands and file paths.
 
-# Data
+## Active workflow and dependencies
 
-- Human: GSE116250
-  - RNA-seq of human left ventricle, 37 human dilated cardiomyopathy (DCM), 13 ischemic cardiomyopathy (ICM) and 14 non-failing (NF) (Sweet et al., BMC Genomics 2018).
-  - Exclude ICM samples.
-  - Compare human dilated cardiomyopathy (DCM) (Experiments) and non-failing (Controls)
-- Mouse: GSE101977
-  - RNA-seq of mouse heart after transverse aortic constriction (pressure-overload heart failure) at several time points.
-  - Compare TAC Day 21 (Experiments) and Sham Day 21 (Controls) only.
-- Fit group-only limma models for both planned comparisons; for human, treat age and sex as limitations rather than covariates.
-- Use the processed RPKM expression matrices from GEO for both datasets. Verify sample IDs, group labels, and biological replicates from GEO metadata before analysis. Do not download expression data or run analyses until the analysis plan is approved.
-- Use the GEO RPKM matrices as supplied without additional between-sample normalization; check distributions and sample QC before modeling.
+Run from the project root in this order:
 
-# Conventions
+1. **Scripts 00–05** (`scripts/00_download_geo_sources.R` through `scripts/05_limma_differential_expression.R`): obtain and verify GEO source files, verify sample metadata, audit/prepare expression, perform QC, and run limma. These scripts and their outputs have already been validated. Script 05 produces the human and combined-mouse tested-gene and DEG tables used downstream.
+2. **Ensembl reference retrieval** (`scripts/ensembl_release116_reference.R`): independently retrieve and validate Ensembl Compara Release 116 data from `https://jun2026.archive.ensembl.org/biomart/martservice`. It generates `results/tables/ensembl_compara_release116_human_mouse_records.csv` and `results/tables/ensembl_compara_source_provenance.csv`; these newly generated files are required inputs to Script 06. Requires R packages `data.table`, `digest`, and network access to Ensembl.
+3. **Script 06** (`scripts/06_ortholog_shared_deg.R`): uses the newly generated Release 116 reference files and Script 05 human and combined-mouse tested-gene/DEG tables to map features, identify eligible one-to-one pairs, classify shared DEGs, and plot signed effects. Requires `data.table`, `ggplot2`, and `digest`. Do not substitute archived reference data.
+4. **Script 07** (`scripts/07_go_bp_enrichment.R`): performs exploratory GO Biological Process over-representation analysis using the current Script 06 shared-DEG and eligible-pair outputs. Requires `AnnotationDbi`, `org.Hs.eg.db`, `clusterProfiler`, and `ggplot2`.
 
-- Use R for analysis, with tidyverse for data handling and ggplot2 for plots where practical.
-- Use limma for differential expression analysis on log2(RPKM + 1) values.
-- Use limma empirical-Bayes moderation with an intensity trend (`eBayes(trend = TRUE)`) and inspect the mean-variance relationship.
-- Before differential expression testing, retain genes with RPKM >= 1 in at least two biological samples within either group. Report the number of genes before filtering, retained, and removed for each dataset.
-- Inspect expression distributions before and after log2(RPKM + 1) transformation.
-- Define DEGs using Benjamini-Hochberg adjusted p-value < 0.05, with no additional effect-size cutoff.
-- Define the limma effect estimate as the difference in mean log2(RPKM + 1) expression: DCM minus NF for human and TAC Day 21 minus Sham Day 21 for mouse. Denote this as Δlog2(RPKM + 1) or expression difference; do not call it conventional log2FC. Rename limma's default `logFC` output column accordingly in results.
-- Comment each major code step so the analysis can be understood and reproduced.
-- Use one-to-one human-mouse orthologs from Ensembl Compara for cross-species comparison. Record the Ensembl release used and report genes without a qualifying one-to-one pair.
-- Preserve GEO feature IDs for analysis; map unambiguously to stable Ensembl gene IDs for orthology, and use symbols for display. Report mapped, unmatched, and ambiguously mapped genes without silently combining or dropping them.
-- Define primary shared DEGs as one-to-one orthologs with adjusted p-value < 0.05 in both datasets and the same sign for Δlog2(RPKM + 1). Report orthologs significant in both datasets with opposite signs separately as direction-discordant.
-- Plot human versus mouse Δlog2(RPKM + 1) for all eligible tested one-to-one ortholog pairs, highlighting concordant shared DEGs, direction-discordant pairs, and other pairs.
-- Use over-representation analysis (ORA) on the primary concordant shared DEG set for the pathway analysis, with GO-annotated one-to-one ortholog pairs that passed filtering and were tested in both datasets as the background universe. Use human ortholog identifiers and Bioconductor `org.Hs.eg.db`; use BH-adjusted p < 0.05 for pathway-term significance and record package/version details. Report eligible pairs without GO BP annotations.
-- Treat GO BP enrichment as exploratory; do not pre-specify expected pathways.
+Script 06 consumes the two reference files generated by the standalone retrieval step, plus Script 05 outputs. Script 07 consumes current Script 06 outputs. Exact complete input/output lists and commands are in `README.md`. Historical files under `results/archive/` are preserved for provenance only; never use them as active workflow inputs.
 
-# Layout
+Upstream dependencies are listed per script in the README: GEO/network access and `sha256sum` for acquisition checks, Base R for metadata and matrix preparation, `ggplot2` for QC, and `limma` plus `ggplot2` for differential expression.
 
-- data/raw/: downloaded GEO data
-- scripts/: R analysis scripts
-- notebooks/: exploratory analysis
-- worksheets/: Save Work_Process.jpynb only
-- plan/: analysis plan and decision log
-- chat/: AI chat history
-- tests/: code and data verification
-- results/tables/: analysis results
-- results/figures/: final figures
-- report/: final report
+## Approved analysis rules
 
-# Boundaries
+- Human: GSE116250 DCM versus non-failing (NF); exclude ICM. Do not adjust for age or sex.
+- Mouse: GSE101977 Day 7 and Day 21 TAC samples combined as TAC, and Day 7 and Day 21 Sham samples combined as Sham. Use a group-only model with no time-point covariate; do not describe the estimate as Day 21-specific.
+- Use GEO RPKM matrices without additional between-sample normalization. Apply the approved RPKM >= 1 in at least two biological samples within either group filter, transform as `log2(RPKM + 1)`, and use group-only limma with `eBayes(trend = TRUE)`. Define DEGs by BH-adjusted p < 0.05 without an effect-size cutoff. Label the estimate as the difference in mean transformed expression, not conventional log2FC.
+- Use unambiguous stable Ensembl IDs and one-to-one Ensembl Compara Release 116 orthologs. Primary shared DEGs are significant in both species with the same effect sign; report opposite-sign significant pairs separately. GO BP ORA is exploratory and uses the approved GO-annotated eligible-pair background and human IDs with `org.Hs.eg.db`.
 
-- Never modify original files in data/raw/ or commit raw data to GitHub.
-- Do not invent missing metadata, sample labels, or experimental groups.
-- Do not include mouse time points other than Day21.
-- Do not compare raw expression values directly across species.
-- Do not silently discard or duplicate samples or genes during filtering and ortholog mapping.
-- Use PCA and sample-correlation plots for QC; do not remove an unusual sample automatically. Discuss and document any proposed sample exclusion before applying it.
-- Do not download expression data or run analyses before the analysis plan is approved.
-- Do not make important analysis decisions without discussing them with me.
+Preserve original GEO files and historical results. Do not silently alter sample/gene inclusion or mapping. Future analysis changes must preserve the approved scientific methods unless the user explicitly requests a change; do not introduce a new analysis decision independently.

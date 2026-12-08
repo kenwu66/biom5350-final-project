@@ -1,0 +1,1 @@
+"human_GEO_feature_ID","human_symbol","human_ensembl_gene_id","mouse_GEO_feature_ID","mouse_symbol","mouse_ensembl_gene_id","human_delta_log2_rpkm_plus1","human_p_value","human_adjusted_p_value_BH","human_DEG_BH_lt_0_05","mouse_delta_log2_rpkm_plus1","mouse_p_value","mouse_adjusted_p_value_BH","mouse_DEG_BH_lt_0_05","human_effect_sign","mouse_effect_sign","shared_deg_class"

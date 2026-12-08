@@ -1,0 +1,10 @@
+"check","passed"
+"12 selected sample IDs match the GEO manifest and matrix columns",TRUE
+"Day 7 and Day 21 each have three TAC and three Sham replicates",TRUE
+"combined group sizes are TAC=6 and Sham=6",TRUE
+"only Day 7 and Day 21 TAC/Sham samples are included",TRUE
+"raw RPKM values are finite and non-negative",TRUE
+"filter counts match the approved 23,951 / 12,905 / 11,046 counts",TRUE
+"transformed values are finite",TRUE
+"saved matrix preserves feature IDs, sample order, and transformed values",TRUE
+"no samples were removed based on QC",TRUE

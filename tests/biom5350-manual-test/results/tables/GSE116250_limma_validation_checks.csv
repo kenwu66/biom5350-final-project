@@ -1,0 +1,9 @@
+"check","passed"
+"group-only model and planned contrast",TRUE
+"sample count and group sizes match manifest",TRUE
+"tested feature count matches approved result",TRUE
+"DEG count matches BH-adjusted p < 0.05",TRUE
+"limma estimate equals direct group mean difference",TRUE
+"adjusted p-values match BH",TRUE
+"finite estimates and valid p-values",TRUE
+"no time-point covariate in mouse model",TRUE

@@ -1,0 +1,3 @@
+"source","release","endpoint","release_check_endpoint","observed_releases","retrieved_UTC"
+"Ensembl BioMart human gene-to-mouse orthology attributes",116,"https://www.ensembl.org/biomart/martservice","https://rest.ensembl.org/info/data","116","2026-12-01 16:08:12 UTC"
+"Ensembl BioMart mouse stable gene ID to external gene name",116,"https://www.ensembl.org/biomart/martservice","https://rest.ensembl.org/info/data","116","2026-12-01 16:08:12 UTC"

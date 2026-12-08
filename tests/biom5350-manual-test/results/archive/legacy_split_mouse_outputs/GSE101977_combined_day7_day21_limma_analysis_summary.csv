@@ -1,0 +1,2 @@
+"dataset","comparison","model","selected_samples","experimental_replicates","control_replicates","features_before_expression_filter","features_retained_by_expression_filter","features_removed_by_expression_filter","genes_tested","DEGs_BH_lt_0_05","limma_version","R_version"
+"GSE101977","TAC Day 7 + Day 21 minus Sham Day 7 + Day 21","group-only limma; eBayes(trend = TRUE); no time-point covariate",12,6,6,23951,12905,11046,12905,2438,"3.66.0","4.5.2"

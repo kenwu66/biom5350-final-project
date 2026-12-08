@@ -1,0 +1,16 @@
+metric,value,details
+human_tested_genes,21910,GSE116250; DCM vs NF
+human_significant_DEGs_BH_lt_0.05,8497,BH-adjusted p < 0.05
+mouse_combined_day7_day21_tested_genes,12905,GSE101977; Day 7/Day 21 pooled TAC vs pooled Sham; no time-point covariate
+mouse_combined_day7_day21_significant_DEGs_BH_lt_0.05,2438,BH-adjusted p < 0.05
+human_mapped_unique,20713,Direct stable Ensembl ID match
+human_unmatched,1197,Human feature ID absent from the Release 116 reference catalog
+human_ambiguous,0,Stable human feature IDs are direct and unique; duplicate IDs are rejected
+mouse_mapped_unique,11850,Mouse symbol maps to one Ensembl stable ID without a tested-feature collision
+mouse_unmatched,1019,Mouse symbol absent from Release 116 reference symbols
+mouse_ambiguous,36,Mouse symbol has multiple IDs or multiple features collide on one ID
+eligible_tested_one_to_one_pairs,10007,Both species tested and uniquely mapped; reference class ortholog_one2one
+shared_significant_both_species,802,BH-adjusted p < 0.05 in both species
+shared_concordant,504,Same nonzero effect sign
+shared_discordant,298,Opposite effect signs
+shared_sign_indeterminate,0,Both significant with an effect estimate equal to zero

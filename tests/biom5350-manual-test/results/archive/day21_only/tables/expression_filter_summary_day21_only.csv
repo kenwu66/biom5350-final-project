@@ -1,0 +1,3 @@
+"dataset","input_feature_rows","sentinel_value_gene_rows_removed","features_entering_expression_filter","retained_features","expression_filter_removed_features","removed_features_total","selected_samples","experimental_group","experimental_replicates","control_group","control_replicates","filter_rule"
+"GSE116250",57730,65,57665,21910,35755,35820,51,"DCM",37,"NF",14,"RPKM >= 1 in at least 2 samples in either planned group"
+"GSE101977",23951,0,23951,12310,11641,11641,6,"TAC Day 21",3,"Sham Day 21",3,"RPKM >= 1 in at least 2 samples in either planned group"

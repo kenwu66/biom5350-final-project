@@ -1,0 +1,2 @@
+"dataset","comparison","input_feature_rows","sentinel_value_gene_rows_removed","features_entering_expression_filter","retained_features","expression_filter_removed_features","removed_features_total","selected_samples","experimental_group","experimental_replicates","control_group","control_replicates","filter_rule"
+"GSE101977","TAC Day 7 + Day 21 versus Sham Day 7 + Day 21",23951,0,23951,12905,11046,11046,12,"TAC",6,"Sham",6,"RPKM >= 1 in at least 2 samples within either combined group"

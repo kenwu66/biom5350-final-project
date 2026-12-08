@@ -1,0 +1,3 @@
+"dataset","contrast","model","selected_samples","experimental_replicates","control_replicates","features_before_expression_filter","features_retained_by_expression_filter","features_removed_by_expression_filter","genes_tested","DEGs_BH_lt_0_05","limma_version","R_version"
+"GSE116250","DCM - NF","group-only limma; eBayes(trend = TRUE)",51,37,14,57665,21910,35755,21910,8497,"3.66.0","4.5.2"
+"GSE101977","TAC - Sham","group-only limma; eBayes(trend = TRUE)",6,3,3,23951,12310,11641,12310,4,"3.66.0","4.5.2"

@@ -1,0 +1,14 @@
+"check","passed"
+"Ensembl Compara release pinned to 116",TRUE
+"all human tested features audited",TRUE
+"all mouse tested features audited",TRUE
+"one row per eligible ortholog pair",TRUE
+"both species effects and adjusted p-values present",TRUE
+"pair class counts sum to eligible pairs",TRUE
+"mapping status counts reconcile to tested features",TRUE
+"human and mouse source feature IDs preserved",TRUE
+"fixed shared-DEG classification fixture",TRUE
+"fixed release-116 orthology mapping fixture",TRUE
+"approved eligible-pair and shared class counts match",TRUE
+"503 + 298 reconciles to 801 shared significant pairs",TRUE
+"scatterplot classes exactly match the underlying pair table",TRUE
