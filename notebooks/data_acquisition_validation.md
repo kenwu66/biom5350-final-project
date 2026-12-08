@@ -1,5 +1,12 @@
 # GEO data acquisition and sample metadata validation
 
+## Current workflow status
+
+The acquisition details and checksums in this document are the dated 2026-11-30 acquisition record; they were not re-downloaded or reverified during this documentation update. The project has since completed the approved analysis: human GSE116250 DCM vs NF and combined mouse GSE101977 Day 7 + Day 21 TAC vs Sham. Current sample assignments are recorded in sample_manifest.csv, and current tested-gene/DEG counts are recorded in limma_analysis_summary.csv.
+
+The remaining text is retained as the historical acquisition-time record, including its then-pending review and duplicate-ID statements. Those statements do not describe the current workflow status.
+
+
 Retrieved processed RPKM matrices and GEO family SOFT metadata on 2026-11-30. No expression transformation, filtering, modeling, differential-expression analysis, or pathway analysis was performed.
 
 ## Sources and file integrity

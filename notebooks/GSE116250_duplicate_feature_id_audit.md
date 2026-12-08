@@ -1,5 +1,9 @@
 # Human GSE116250 repeated feature ID audit
 
+## Current workflow status
+
+This document audits repeated IDs in the supplied raw matrix and the audit itself did not transform that source. The active workflow subsequently applied Script 02's documented rule: exclude all rows carrying any repeated Ensembl Gene ID before expression filtering. The derived input is data/processed/GSE116250_rpkm_unique_gene_ids.txt.gz; the excluded IDs are listed in results/tables/GSE116250_excluded_duplicate_gene_ids.txt. The current expression-filter summary records 57,665 human features entering the filter and 21,910 retained. The source-row observations and provenance limits below remain an audit of the original GEO matrix.
+
 ## Scope and method
 
 Inspected `data/raw/GSE116250_rpkm.txt.gz` as supplied. The matrix contains 57,974 feature rows and 64 sample columns (64 samples). For each repeated first-column `Gene` identifier, compared the complete expression vector across all sample columns exactly as stored. No filtering, transformation, differential expression analysis, row removal, or row combination was performed. Matrix line numbers below count the header as line 1.
@@ -21,14 +25,14 @@ GEO processing notes say the RPKM values were derived with Cufflinks and the Ens
 
 Thus, it is **not possible to establish from these files alone** whether the 114 differing profiles are transcript-level quantifications, multiple annotation records/models carrying the same gene ID, or another processing/export issue. The pattern is compatible with multiple quantified records keyed to one gene ID, but calling them different transcripts or assigning a specific annotation error would go beyond the supplied evidence. The exact-copy pairs could be redundant records, but their origin is also undocumented.
 
-## Handling options before DE and ortholog mapping
+## Historical handling options before DE and ortholog mapping (superseded)
 
 1. **Keep the source matrix immutable and trace the provenance first (recommended next step).** Check the original supplementary file/paper processing details and, if available, the exact GTF or Cufflinks output to see whether there are transcript identifiers or repeated gene records. Maintain a unique source-row key while retaining the original Ensembl ID and row values.
 2. **If the repeated rows are confirmed to be transcript-level estimates, construct one gene-level value per sample using a method appropriate to the source quantification.** Do not automatically sum RPKM values: RPKM is length-normalized, and summing transcript RPKMs is not generally equivalent to gene-level RPKM. Prefer source gene-level output or consistent re-quantification from counts/reads when available.
 3. **If they are exact redundant records, retain one copy only after confirming provenance**, and document which source row was retained. The five exact pairs are candidates for this check, not an automatic deletion instruction.
 4. **If unresolved, avoid treating repeated rows as independent genes in the primary DEG/ortholog table.** A one-to-one ortholog join on a duplicated Ensembl ID can multiply rows, while testing duplicate rows separately can yield multiple tests for the same gene. A conservative fallback is to flag unresolved IDs and exclude those IDs from gene-level cross-species comparison, reporting the exclusions; whether they also need exclusion from the primary human DEG analysis should be decided before modeling.
 
-No duplicate-resolution method has been applied. Please review this audit before we proceed to expression filtering or limma analysis.
+The preceding options record the decision point at the time of this audit. They are superseded for the current approved workflow: Script 02 excludes every row carrying a repeated Ensembl Gene ID, and current expression filtering and limma results are available in the active results tables. The audit still does not establish the biological origin of the repeated source rows.
 
 ## Full repeated-ID summary table
 

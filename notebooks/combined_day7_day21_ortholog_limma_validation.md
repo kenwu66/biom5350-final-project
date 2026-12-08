@@ -2,6 +2,19 @@
 
 > **Historical validation record:** This note documents the earlier Script 06 reference-input workflow and its recorded comparisons. The current downstream workflow first generates Ensembl Compara Release 116 reference files with `scripts/ensembl_release116_reference.R`, then runs Scripts 06 and 07 as documented in the root [`README.md`](../README.md). Values and filenames in this historical validation are retained unchanged.
 
+
+## Current Release 116 workflow and results
+
+The current workflow runs scripts/ensembl_release116_reference.R first to generate the Release 116 reference tables, then Script 06, then Script 07. Script 06 uses the newly generated reference tables and current Script 05 outputs; archived reference data are not active inputs.
+
+Current Script 06 results record 10,007 eligible tested one-to-one pairs, 802 significant in both species, 504 direction-concordant pairs, and 298 direction-discordant pairs. Feature mapping records 20,713 unique human mappings and 1,197 unmatched human features; mouse records 11,850 unique mappings, 1,019 unmatched features, and 36 ambiguous mappings. The current saved validation table contains 35 checks, all TRUE.
+
+- Reference data: [Release 116 records](../results/tables/ensembl_compara_release116_human_mouse_records.csv) and [source provenance](../results/tables/ensembl_compara_source_provenance.csv).
+- Current Script 06 summary and checks: [summary](../results/tables/GSE116250_GSE101977_release116_shared_DEG_summary.csv), [validation checks](../results/tables/GSE116250_GSE101977_release116_validation_checks.csv).
+- Current shared DEG outputs: [eligible pairs](../results/tables/GSE116250_GSE101977_release116_eligible_one2one_tested_pairs.csv), [shared DEGs](../results/tables/GSE116250_GSE101977_release116_shared_DEGs.csv), [effect scatter](../results/figures/GSE116250_GSE101977_release116_ortholog_effect_scatter.png).
+- Current GO BP results from Script 07: initial foreground 504 and effective annotated foreground 473; initial background 10,007 and effective annotated background 9,360; 5,221 terms tested and 6 significant. The current saved GO validation table contains 19 checks, all TRUE. The six enriched terms are muscle cell development, muscle structure development, cell communication, response to stimulus, signaling, and signal transduction. See [analysis summary](../results/tables/GO_BP_analysis_summary_release116.csv), [enrichment table](../results/tables/GO_BP_enrichment_release116.csv), and [validation checks](../results/tables/GO_BP_validation_checks_release116.csv).
+
+The dated run information and results below are retained as a historical verification record. Its prior reference-input counts, output filenames, and statement that GO enrichment had not started do not describe the current workflow. Historical Day 21-only outputs are preserved under results/archive/day21_only/ and are not active inputs.
 Run date: 2026-12-02  
 Scope: combined-time-point analysis and consolidated-script verification. Scripts `04`–`06` were run in sequence; saved human and combined-mouse results were compared with the approved pre-refactor tables. GO enrichment was not started.
 

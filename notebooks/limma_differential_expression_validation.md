@@ -1,5 +1,19 @@
 # Limma differential-expression validation
 
+## Current finalized analysis
+
+The active Script 05 results use human GSE116250 DCM vs NF (37 vs 14 samples) and mouse GSE101977 combined Day 7 + Day 21 TAC vs Sham (6 vs 6 samples), with no mouse time-point covariate. The approved group-only limma model and BH-adjusted p < 0.05 DEG rule are unchanged. Current results contain 21,910 tested human genes and 8,497 DEGs, and 12,905 tested mouse genes and 2,438 DEGs.
+
+- Current summary: [limma_analysis_summary.csv](../results/tables/limma_analysis_summary.csv).
+- Human tested genes and DEGs: [all tested](../results/tables/GSE116250_limma_all_tested.csv), [DEGs](../results/tables/GSE116250_limma_DEGs_BH_lt_0.05.csv).
+- Combined mouse tested genes and DEGs: [all tested](../results/tables/GSE101977_combined_day7_day21_limma_all_tested.csv), [DEGs](../results/tables/GSE101977_combined_day7_day21_limma_DEGs_BH_lt_0.05.csv).
+- Current validation records: human and combined-mouse check tables are listed in the root README; their saved records each contain 8/8 TRUE checks.
+
+## Historical validation record (2026-11-30)
+
+The dated run record below is retained as historical evidence. Its Day 21-only mouse sample counts, gene counts, DEG results, and unsuffixed output links describe the superseded comparison; they are not current results or inputs.
+
+
 Run date: 2026-11-30
 
 ## Workflow and comparisons

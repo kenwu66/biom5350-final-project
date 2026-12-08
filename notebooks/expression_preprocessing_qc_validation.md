@@ -1,5 +1,16 @@
 # Expression preprocessing and QC validation
 
+## Current finalized workflow status
+
+The active preprocessing and QC results use human GSE116250 DCM vs NF (37 vs 14 samples) and combined mouse GSE101977 Day 7 + Day 21 TAC vs Sham (6 vs 6 samples), with no time-point covariate. The active expression-filter summary records 65 human sentinel-bearing feature rows removed, 21,910 retained human genes, and 12,905 retained mouse genes.
+
+The saved current QC report records human PCA PC1/PC2 variance of 12.94%/6.32% and mean sample-correlation range 0.8969–0.9463; mouse values are 28.24%/10.31% and 0.9295–0.9556, with no mouse samples removed. See the current expression filter summary, QC report, and active validation records listed in the root README.
+
+## Historical validation record (2026-11-30)
+
+The dated record below preserves the earlier preprocessing/QC snapshot. Its Day 21-only mouse filter counts, sample selection, PCA values, and statements that limma was pending are historical and superseded by the current saved analysis records. Acquisition-time hashes in that record remain historical evidence and were not rechecked during this documentation update.
+
+
 Run date: 2026-11-30
 
 ## Scope and input scale

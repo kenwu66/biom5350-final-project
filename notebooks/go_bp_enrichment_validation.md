@@ -2,6 +2,15 @@
 
 > **Historical validation record:** This note records a prior GO BP run and its then-current inputs, counts, and outputs. The active workflow now consumes the Release 116 Script 06 files documented in the root [`README.md`](../README.md), and Script 07 writes the `GO_BP_*_release116` outputs. Historical validation values below are retained unchanged.
 
+
+## Current Release 116 GO BP results
+
+Script 07 now uses the current Release 116 Script 06 shared-DEG and eligible-pair tables. The current analysis records 504 initial concordant shared DEGs (473 GO-annotated), 10,007 initial eligible background pairs (9,360 GO-annotated), 5,221 tested GO BP terms, and 6 significantly enriched terms (BH-adjusted p < 0.05): muscle cell development, muscle structure development, cell communication, response to stimulus, signaling, and signal transduction. The saved current validation table records 19 checks, all TRUE. The saved package record reports R 4.5.2, AnnotationDbi 1.72.0, org.Hs.eg.db 3.22.0, clusterProfiler 4.18.4, and ggplot2 4.0.3.
+
+- [Enrichment table](../results/tables/GO_BP_enrichment_release116.csv) and [dot plot](../results/figures/GO_BP_dotplot_release116.png).
+- [Analysis summary](../results/tables/GO_BP_analysis_summary_release116.csv), [parameters](../results/tables/GO_BP_analysis_parameters_release116.csv), and [input provenance](../results/tables/GO_BP_input_provenance_release116.csv).
+- [Identifier mapping audit](../results/tables/GO_BP_identifier_mapping_audit_release116.csv), [unmapped primary genes](../results/tables/GO_BP_unmapped_primary_genes_release116.csv), and [unmapped background pairs](../results/tables/GO_BP_unmapped_background_pairs_release116.csv).
+- [Annotation mapping summary](../results/tables/GO_BP_annotation_mapping_summary_release116.csv), [validation checks](../results/tables/GO_BP_validation_checks_release116.csv), [package versions](../results/tables/GO_BP_package_versions_release116.csv), and [session information](../results/tables/GO_BP_session_info_release116.txt).
 Run date: 2026-12-02  
 Scope: exploratory GO BP over-representation analysis for the active combined Day 7/Day 21 mouse comparison. The analysis reused the reviewed script-06 result tables and did not rerun preprocessing, limma, or ortholog mapping.
 
