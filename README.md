@@ -308,7 +308,7 @@ The combined mouse model, DEG tables, ortholog comparison, and GO BP analysis al
 
 ## Project layout
 
-~~~text
+```text
 data/raw/          Original GEO source files (preserve unchanged)
 data/processed/    Derived and analysis-ready expression matrices
 scripts/           Active R workflow, including standalone Ensembl retrieval
@@ -321,5 +321,5 @@ tests/             Verification materials and manual verification notebook
 results/tables/    Active tables, audits, validation, and provenance
 results/figures/   Active QC, limma, ortholog, and GO figures
 results/archive/   Historical outputs; not inputs to the current workflow
-report/            Project summaries and historical analysis notes
-~~~
+report/            Final Project Write-Up
+```
