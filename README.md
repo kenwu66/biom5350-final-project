@@ -13,6 +13,52 @@ This project compares transcriptional changes in human dilated cardiomyopathy (D
 
 Use the supplied RPKM matrices without between-sample normalization. Filter genes to RPKM ≥ 1 in at least two biological samples within either group, then model log2(RPKM + 1). Script 05 fits group-only limma models with eBayes trend moderation. The mouse model has no time-point covariate: its estimate is a combined Day 7 + Day 21 comparison, not a Day 21-specific effect. DEGs have BH-adjusted p < 0.05, with no effect-size cutoff. The estimate is the difference in mean log2(RPKM + 1), called `delta_log2_rpkm_plus1`.
 
+## Software Environment and Package Dependencies
+
+The saved analysis records report **R 4.5.2** on **x86_64 Ubuntu 26.04 LTS**. Package versions below are the versions recorded in the original run records, not a promise that current repositories will install the same versions.
+
+**CRAN packages used directly**
+
+- `data.table` — 1.18.6.1 (standalone Ensembl retrieval and Script 06)
+- `digest` — 0.6.39 (standalone Ensembl retrieval and Script 06)
+- `ggplot2` — 4.0.3 (Scripts 04–07)
+- `scales` — 1.4.0 (Script 04)
+
+**Bioconductor packages used directly**
+
+- `limma` — 3.66.0 (Script 05)
+- `AnnotationDbi` — 1.72.0 (Script 07)
+- `org.Hs.eg.db` — 3.22.0 (Script 07)
+- `clusterProfiler` — 4.18.4 (Script 07)
+
+Scripts 00–03 otherwise use base and recommended packages supplied with R. The saved session records do not state the Bioconductor release explicitly, so it is not specified here. The recorded versions are supported by `results/tables/limma_session_info.txt`, `results/tables/GSE116250_GSE101977_release116_session_info.txt`, `results/tables/GO_BP_session_info_release116.txt`, and `results/tables/GO_BP_package_versions_release116.csv`.
+
+To install repository-compatible packages in a new R environment:
+
+```r
+install.packages(c("data.table", "digest", "ggplot2", "scales", "BiocManager"))
+BiocManager::install(c("limma", "AnnotationDbi", "org.Hs.eg.db", "clusterProfiler"))
+```
+
+These standard commands resolve versions available from the current CRAN and Bioconductor repositories for your R installation. They do **not** pin the versions recorded above. The project has no package lockfile, and exact restoration may require obtaining the corresponding archived package versions and compatible dependencies. Do not assume that a current default install reproduces the original environment exactly.
+
+Check the environment before running the workflow:
+
+```r
+R.version.string
+sessionInfo()
+packageVersion("data.table")
+packageVersion("digest")
+packageVersion("ggplot2")
+packageVersion("scales")
+packageVersion("limma")
+packageVersion("AnnotationDbi")
+packageVersion("org.Hs.eg.db")
+packageVersion("clusterProfiler")
+```
+
+Package and annotation releases can affect gene identifiers, ortholog mapping, GO annotations and enrichment, as well as statistical results. The download scripts call the `libcurl` download method, so R must have libcurl support; the workflow also requires network access to NCBI GEO and the Ensembl archive. System `sha256sum` must be available for source integrity checks, but its version is not recorded. The saved session records identify BLAS `libblas.so.3.12.1` and LAPACK `liblapack.so.3.12.1` (LAPACK version 3.12.0).
+
 ## Workflow and script inputs/outputs
 
 Run each command from the project root in the order below. All paths are relative to the project root. Each output listed is written by that script.
